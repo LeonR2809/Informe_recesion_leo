@@ -1,5 +1,5 @@
 {
-  "run_date": "2026-11-09",
+  "run_date": "2026-11-16",
   "data_through": "2026-09",
   "lagged_series": [
     "SPREAD (last: 2026-09)",
@@ -9,16 +9,16 @@
     "PPIACO_YOY (last: 2026-09)",
     "HOUST_YOY (last: 2026-09)"
   ],
-  "ensemble_probability": 9.11,
-  "bic_probability": 17.98,
-  "ci_lower": 10.93,
-  "ci_upper": 24.57,
+  "ensemble_probability": 9.07,
+  "bic_probability": 17.82,
+  "ci_lower": 10.81,
+  "ci_upper": 24.31,
   "signal": "LOW",
   "consensus": "MODERATE",
   "model_probabilities": {
     "NY Fed (Spread Only)": 11.42,
     "Wright (Spread + FF)": 7.33,
-    "BIC-Selected": 17.98,
+    "BIC-Selected": 17.82,
     "Estrella-Mishkin": 8.4,
     "Chauvet-Piger": 0.4
   },
@@ -52,7 +52,7 @@
       "percentile": 43.0
     },
     "PPIACO_YOY": {
-      "value": 8.6199,
+      "value": 8.5681,
       "category": "Inflaci\u00f3n",
       "percentile": 86.0
     },
@@ -68,22 +68,22 @@
       "category": "Rendimientos (derivada)",
       "current_value": 0.8699999999999997,
       "std_dev": 1.31270847384342,
-      "prob_minus_1sd": 32.08173807741138,
-      "prob_plus_1sd": 8.587062612370866,
-      "impact_pp": -23.494675465040515,
-      "trigger_30pct": -0.27,
-      "distance_30pct": -1.14,
-      "trigger_50pct": -1.8,
-      "distance_50pct": -2.67
+      "prob_minus_1sd": 31.853596637968558,
+      "prob_plus_1sd": 8.48742308900462,
+      "impact_pp": -23.366173548963936,
+      "trigger_30pct": -0.29,
+      "distance_30pct": -1.16,
+      "trigger_50pct": -1.82,
+      "distance_50pct": -2.69
     },
     {
       "feature": "HSN1F_YOY",
       "category": "Vivienda",
       "current_value": -0.15432098765432167,
       "std_dev": 19.396338885291975,
-      "prob_minus_1sd": 18.361926638017007,
-      "prob_plus_1sd": 17.60855138747701,
-      "impact_pp": -0.753375250539996,
+      "prob_minus_1sd": 18.19284421630723,
+      "prob_plus_1sd": 17.443875558357565,
+      "impact_pp": -0.7489686579496642,
       "trigger_30pct": null,
       "distance_30pct": null,
       "trigger_50pct": null,
@@ -94,75 +94,75 @@
       "category": "Rendimientos",
       "current_value": 3.63,
       "std_dev": 3.9797023972345182,
-      "prob_minus_1sd": 2.7763453621087457,
-      "prob_plus_1sd": 53.29493008926073,
-      "impact_pp": 50.51858472715199,
-      "trigger_30pct": 5.19,
-      "distance_30pct": 1.56,
-      "trigger_50pct": 7.28,
-      "distance_50pct": 3.65
+      "prob_minus_1sd": 2.735875568673438,
+      "prob_plus_1sd": 53.041116198201536,
+      "impact_pp": 50.3052406295281,
+      "trigger_30pct": 5.22,
+      "distance_30pct": 1.59,
+      "trigger_50pct": 7.31,
+      "distance_50pct": 3.68
     },
     {
       "feature": "CPILFESL_YOY",
       "category": "Inflaci\u00f3n",
       "current_value": 2.4665177892309265,
       "std_dev": 2.4359477156837293,
-      "prob_minus_1sd": 45.96764232048861,
-      "prob_plus_1sd": 4.174411466519755,
-      "impact_pp": -41.79323085396885,
-      "trigger_30pct": 1.3,
-      "distance_30pct": -1.17,
-      "trigger_50pct": -0.27,
-      "distance_50pct": -2.74
+      "prob_minus_1sd": 45.71441005233323,
+      "prob_plus_1sd": 4.11778870450305,
+      "impact_pp": -41.59662134783018,
+      "trigger_30pct": 1.28,
+      "distance_30pct": -1.19,
+      "trigger_50pct": -0.29,
+      "distance_50pct": -2.76
     },
     {
       "feature": "PPIACO_YOY",
       "category": "Inflaci\u00f3n",
-      "current_value": 8.619901051235335,
+      "current_value": 8.568063485771349,
       "std_dev": 5.802184112653173,
-      "prob_minus_1sd": 5.150896303299681,
-      "prob_plus_1sd": 42.00955734416785,
-      "impact_pp": 36.85866104086817,
+      "prob_minus_1sd": 5.083844684880903,
+      "prob_plus_1sd": 41.76022635157755,
+      "impact_pp": 36.67638166669665,
       "trigger_30pct": 11.8,
-      "distance_30pct": 3.18,
+      "distance_30pct": 3.23,
       "trigger_50pct": 16.06,
-      "distance_50pct": 7.44
+      "distance_50pct": 7.49
     },
     {
       "feature": "HOUST_YOY",
       "category": "Vivienda",
       "current_value": -4.399441340782118,
       "std_dev": 20.29399485522475,
-      "prob_minus_1sd": 37.86651679804772,
-      "prob_plus_1sd": 6.387233422275789,
-      "impact_pp": -31.47928337577193,
-      "trigger_30pct": -17.49,
-      "distance_30pct": -13.09,
-      "trigger_50pct": -35.02,
-      "distance_50pct": -30.62
+      "prob_minus_1sd": 37.62400918756121,
+      "prob_plus_1sd": 6.307789645100204,
+      "impact_pp": -31.316219542461003,
+      "trigger_30pct": -17.71,
+      "distance_30pct": -13.31,
+      "trigger_50pct": -35.24,
+      "distance_50pct": -30.84
     }
   ],
-  "adverse_scenario_probability": 99.64,
+  "adverse_scenario_probability": 99.63,
   "sign_warnings": [],
   "trend_attribution": {
     "prob_24m_ago": 5.33,
-    "prob_current": 17.98,
-    "prob_change_pp": 12.65,
+    "prob_current": 17.82,
+    "prob_change_pp": 12.49,
     "partial_effects": {
-      "SPREAD": -9.7735,
-      "HSN1F_YOY": 0.1044,
-      "FEDFUNDS": -7.7368,
-      "CPILFESL_YOY": 7.0334,
-      "PPIACO_YOY": 19.1859,
-      "HOUST_YOY": 3.8406
+      "SPREAD": -9.7337,
+      "HSN1F_YOY": 0.104,
+      "FEDFUNDS": -7.7052,
+      "CPILFESL_YOY": 7.0047,
+      "PPIACO_YOY": 18.9924,
+      "HOUST_YOY": 3.825
     },
     "top_improvement": {
       "feature": "SPREAD",
-      "effect_pp": -9.7735
+      "effect_pp": -9.7337
     },
     "top_risk": {
       "feature": "PPIACO_YOY",
-      "effect_pp": 19.1859
+      "effect_pp": 18.9924
     }
   },
   "model_metadata": {
